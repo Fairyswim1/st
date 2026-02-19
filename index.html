@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>정수론 과목세특 시스템</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="container">
+    <!-- Hero Section -->
+    <div class="hero-section fade-in">
+      <div class="hero-content text-center">
+        <div class="hero-icon mb-lg">
+          <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="80" height="80" rx="20" fill="url(#gradient1)" />
+            <path d="M25 40L35 50L55 30" stroke="white" stroke-width="4" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <defs>
+              <linearGradient id="gradient1" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#667eea" />
+                <stop offset="1" stop-color="#764ba2" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+
+        <h1 class="mb-md">정수론 과목세특 시스템</h1>
+        <p class="hero-subtitle mb-xl">
+          한 학기 동안의 정수론 수업 경험을 기록하세요.<br>
+          여러분의 활동 내역이 체계적으로 정리됩니다
+        </p>
+
+        <div class="hero-buttons flex-center gap-md">
+          <a href="student-form.html" class="btn btn-primary btn-lg pulse">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 5V15M5 10H15" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+            학생 설문 작성
+          </a>
+          <!-- Admin dashboard button removed for security -->
+          <a href="admin-dashboard.html" class="btn btn-outline btn-lg" style="display: none;">
+            관리자 (숨김)
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="features-section mt-xl">
+      <h2 class="text-center mb-lg">주요 기능</h2>
+
+      <div class="features-grid">
+        <div class="feature-card card-glass fade-in">
+          <div class="feature-icon mb-md">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="24" fill="url(#gradient2)" opacity="0.2" />
+              <path d="M16 24L22 30L32 18" stroke="url(#gradient2)" stroke-width="3" stroke-linecap="round"
+                stroke-linejoin="round" />
+              <defs>
+                <linearGradient id="gradient2" x1="16" y1="18" x2="32" y2="30" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#667eea" />
+                  <stop offset="1" stop-color="#764ba2" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <h3>간편한 설문 작성</h3>
+          <p>학번과 이름만 입력하고, 한 학기 동안의 수업 경험을 체계적으로 기록할 수 있습니다.</p>
+        </div>
+
+        <div class="feature-card card-glass fade-in" style="animation-delay: 0.1s;">
+          <div class="feature-icon mb-md">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="24" fill="url(#gradient3)" opacity="0.2" />
+              <path
+                d="M14 34V20C14 18.8954 14.8954 18 16 18H32C33.1046 18 34 18.8954 34 20V34M14 34H10M14 34H34M34 34H38M20 14V18M28 14V18"
+                stroke="url(#gradient3)" stroke-width="2.5" stroke-linecap="round" />
+              <defs>
+                <linearGradient id="gradient3" x1="10" y1="14" x2="38" y2="34" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#4facfe" />
+                  <stop offset="1" stop-color="#00f2fe" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <h3>구글 시트 자동 저장</h3>
+          <p>모든 응답이 실시간으로 구글 시트에 저장되어 언제든지 확인하고 관리할 수 있습니다.</p>
+        </div>
+
+        <div class="feature-card card-glass fade-in" style="animation-delay: 0.2s;">
+          <div class="feature-icon mb-md">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="24" fill="url(#gradient4)" opacity="0.2" />
+              <path d="M24 14L26.5 21.5H34.5L28 26.5L30.5 34L24 29L17.5 34L20 26.5L13.5 21.5H21.5L24 14Z"
+                stroke="url(#gradient4)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              <defs>
+                <linearGradient id="gradient4" x1="13.5" y1="14" x2="34.5" y2="34" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#fa709a" />
+                  <stop offset="1" stop-color="#fee140" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <h3>활동 내역 자동 정리</h3>
+          <p>학생의 응답을 바탕으로 수업 활동 내역을 체계적으로 정리하여 보관합니다.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Info Section -->
+    <div class="info-section mt-xl">
+      <div class="card-glass">
+        <h3 class="mb-md">📝 설문 내용</h3>
+        <div class="info-content">
+          <div class="info-category mb-lg">
+            <h4 class="mb-sm" style="color: var(--primary-color);">과목세특 관련 질문 (4개)</h4>
+            <ul class="info-list">
+              <li>정수론 수업 중 기억에 남는 수업과 배운 점</li>
+              <li>수학 시간의 자신에 대한 자기 평가</li>
+              <li>모둠 친구들의 도움 사례</li>
+              <li>한 학기 수업을 통한 느낀 점과 성장</li>
+            </ul>
+          </div>
+
+          <div class="info-category">
+            <h4 class="mb-sm" style="color: var(--success-color);">증명 순서 맞추기 프로그램 설문 (2개)</h4>
+            <ul class="info-list">
+              <li>프로그램의 도움 정도 (5점 척도)</li>
+              <li>프로그램 활용 소감</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer mt-xl text-center">
+      <p class="text-muted">
+        Made with ❤️ for Number Theory Students
+      </p>
+    </footer>
+  </div>
+
+  <style>
+    /* Hero Section Styles */
+    .hero-section {
+      padding: var(--spacing-2xl) 0;
+    }
+
+    .hero-content {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .hero-icon {
+      display: inline-block;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+    .hero-subtitle {
+      font-size: var(--font-size-lg);
+      color: var(--text-secondary);
+      line-height: 1.8;
+    }
+
+    .hero-buttons {
+      flex-wrap: wrap;
+    }
+
+    /* Features Section */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: var(--spacing-lg);
+      margin-top: var(--spacing-xl);
+    }
+
+    .feature-card {
+      text-align: center;
+      padding: var(--spacing-xl);
+    }
+
+    .feature-icon {
+      display: inline-block;
+    }
+
+    .feature-card h3 {
+      font-size: var(--font-size-xl);
+      margin-bottom: var(--spacing-sm);
+    }
+
+    .feature-card p {
+      font-size: var(--font-size-sm);
+      line-height: 1.6;
+    }
+
+    /* Info Section */
+    .info-list {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .info-list li {
+      padding: var(--spacing-xs) 0;
+      padding-left: var(--spacing-lg);
+      position: relative;
+      color: var(--text-secondary);
+    }
+
+    .info-list li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: var(--primary-color);
+      font-weight: bold;
+    }
+
+    /* Footer */
+    .footer {
+      padding: var(--spacing-xl) 0;
+      border-top: 1px solid var(--border-color);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero-section {
+        padding: var(--spacing-xl) 0;
+      }
+
+      .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .hero-buttons .btn {
+        width: 100%;
+      }
+
+      .features-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</body>
+
+</html>

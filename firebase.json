@@ -1,0 +1,42 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "README.md",
+      "google-apps-script.gs",
+      "google-apps-script-fixed.gs"
+    ],
+    "rewrites": [
+      {
+        "source": "/student",
+        "destination": "/student-form.html"
+      },
+      {
+        "source": "/admin",
+        "destination": "/admin-dashboard.html"
+      },
+      {
+        "source": "/group-help",
+        "destination": "/group-help.html"
+      },
+      {
+        "source": "/survey",
+        "destination": "/survey-results.html"
+      }
+    ],
+    "headers": [
+      {
+        "source": "**/*.@(js|css|html)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "max-age=3600"
+          }
+        ]
+      }
+    ]
+  }
+}

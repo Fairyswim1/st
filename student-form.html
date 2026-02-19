@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>학생 설문 작성 - 정수론 과목세특</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container-sm">
+        <!-- Header -->
+        <div class="form-header text-center mb-xl fade-in">
+            <h1>정수론 수업 설문</h1>
+            <p class="text-secondary">한 학기 동안의 경험을 솔직하게 작성해주세요</p>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-container fade-in">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+            </div>
+            <p class="progress-text" id="progressText">0% 완료</p>
+        </div>
+
+        <!-- Form -->
+        <form id="studentForm" class="student-form card-glass fade-in">
+            <!-- Section 1: Basic Info -->
+            <div class="form-section" id="section1">
+                <h2 class="section-title mb-lg">
+                    <span class="section-number">1</span>
+                    기본 정보
+                </h2>
+
+                <div class="form-group">
+                    <label for="studentId" class="form-label">학번</label>
+                    <input type="text" id="studentId" name="studentId" class="form-input" placeholder="예: 10101">
+                </div>
+
+                <div class="form-group">
+                    <label for="studentName" class="form-label">이름</label>
+                    <input type="text" id="studentName" name="studentName" class="form-input" placeholder="홍길동">
+                </div>
+            </div>
+
+            <!-- Section 2: 과목세특 질문 -->
+            <div class="form-section mt-xl">
+                <h2 class="section-title mb-lg">
+                    <span class="section-number">2</span>
+                    과목세특 관련 질문
+                </h2>
+
+                <div class="form-group">
+                    <label for="question1" class="form-label">
+                        1. 정수론 수업 중 기억에 남는 수업과, 그때 배운 점, 깨달은 점, 어려움을 극복한 점, 자신이 한 일 등에 대해 적어주세요.
+                    </label>
+                    <p class="form-hint">모둠별 토론수업, 게임, 수행평가, 발표, 탐구 등 여러 활동 중에 구체적으로 내용을 써주세요. 여러 개 써도 됩니다. (해당 사항 없으면
+                        비워두셔도 됩니다)</p>
+                    <textarea id="question1" name="question1" class="form-textarea"
+                        placeholder="예: 페르마의 소정리를 증명하는 모둠 활동에서 처음에는 귀류법을 이해하기 어려웠지만, 친구들과 토론하며 논리적 흐름을 파악할 수 있었습니다..."
+                        rows="6"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="question2" class="form-label">
+                        2. 수학 시간의 자신이 어떤 모습이었는지 스스로 평가해보세요. 구체적인 에피소드가 기억나면 써주세요.
+                    </label>
+                    <p class="form-hint">예: ~의 풀이를 다른 방법으로 풀어서 발표함, 친구 OO이가 모르는 것 같으면 친절하게 설명해줌 등 (해당 사항 없으면 비워두셔도 됩니다)
+                    </p>
+                    <textarea id="question2" name="question2" class="form-textarea"
+                        placeholder="예: 유클리드 호제법 문제를 풀 때 재귀적 방법과 반복적 방법 두 가지로 접근하여 발표했습니다..." rows="6"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="question3" class="form-label">
+                        3. 우리 모둠의 친구가 어떤 도움을 줬는지 이름과 함께 사례를 써주세요.
+                    </label>
+                    <p class="form-hint">다른 모둠도 됩니다 (해당 사항 없으면 비워두셔도 됩니다)</p>
+                    <textarea id="question3" name="question3" class="form-textarea"
+                        placeholder="예: 김철수 학생이 중국인의 나머지 정리를 시각적으로 설명해주어서 이해가 쉬웠습니다..." rows="6"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="question4" class="form-label">
+                        4. 한 학기 동안 모둠별 토론 수업, 증명 순서 맞추기, 게임 수업 등으로 정수론 수업을 하면서 느낀점과 자신에게 어떤 도움이 되었는지 적어주세요.
+                    </label>
+                    <p class="form-hint">또는 수업을 듣고 난 후 실력 향상을 위해 개인적으로 노력한 점도 좋습니다. (예: 정리를 증명하면서 논리적인 사고를 길렀음, 다른 친구들에게
+                        설명을 해주며 수학 실력이 향상됨 등) (해당 사항 없으면 비워두셔도 됩니다)</p>
+                    <textarea id="question4" name="question4" class="form-textarea"
+                        placeholder="예: 증명 순서 맞추기 활동을 통해 논리적 순서의 중요성을 깨달았고, 집에서 복습할 때도 증명 과정을 단계별로 정리하는 습관이 생겼습니다..."
+                        rows="6"></textarea>
+                </div>
+            </div>
+
+            <!-- Section 3: 증명 순서 맞추기 설문 -->
+            <div class="form-section mt-xl">
+                <h2 class="section-title mb-lg">
+                    <span class="section-number">3</span>
+                    증명 순서 맞추기 프로그램 설문
+                </h2>
+
+                <div class="form-group">
+                    <label class="form-label">
+                        1. 증명 순서 맞추기 프로그램이 정수론 증명 수업에 많은 도움이 되었다.
+                    </label>
+                    <p class="form-hint">(해당 사항 없으면 비워두셔도 됩니다)</p>
+                    <div class="radio-group mt-md">
+                        <div class="radio-option">
+                            <input type="radio" id="survey1_1" name="survey1" value="1">
+                            <label for="survey1_1">전혀 그렇지 않다</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="survey1_2" name="survey1" value="2">
+                            <label for="survey1_2">그렇지 않다</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="survey1_3" name="survey1" value="3">
+                            <label for="survey1_3">보통이다</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="survey1_4" name="survey1" value="4">
+                            <label for="survey1_4">그렇다</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="survey1_5" name="survey1" value="5">
+                            <label for="survey1_5">매우 그렇다</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="survey2" class="form-label">
+                        2. 증명 순서 맞추기 프로그램을 활용하면서 느낀점을 쓰세요.
+                    </label>
+                    <p class="form-hint">(해당 사항 없으면 비워두셔도 됩니다)</p>
+                    <textarea id="survey2" name="survey2" class="form-textarea"
+                        placeholder="예: 증명의 논리적 흐름을 파악하는 데 도움이 되었고, 게임처럼 재미있게 학습할 수 있어서 좋았습니다..." rows="6"></textarea>
+                </div>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="form-actions mt-xl">
+                <button type="submit" class="btn btn-primary btn-lg" id="submitBtn">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M16 10L4 10M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    제출하기
+                </button>
+            </div>
+        </form>
+
+        <!-- Success Message (Hidden by default) -->
+        <div id="successMessage" class="success-card card-glass text-center hidden">
+            <div class="success-icon mb-lg">
+                <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="40" cy="40" r="40" fill="url(#successGradient)" opacity="0.2" />
+                    <path d="M25 40L35 50L55 30" stroke="url(#successGradient)" stroke-width="4" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <defs>
+                        <linearGradient id="successGradient" x1="25" y1="30" x2="55" y2="50"
+                            gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#4facfe" />
+                            <stop offset="1" stop-color="#00f2fe" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+            <h2 class="mb-md">제출 완료!</h2>
+            <p class="mb-lg">설문에 참여해주셔서 감사합니다.<br>응답이 성공적으로 저장되었습니다.<br><br><strong>이제 브라우저 창을 닫아주세요.</strong></p>
+        </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="spinner"></div>
+        <p class="mt-md">제출 중입니다...</p>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="student-form.js"></script>
+
+    <style>
+        /* Student Form Bright Theme Override */
+        body {
+            background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+            font-size: 18px;
+            /* 1.5x base size */
+        }
+
+        .container-sm {
+            max-width: 900px;
+        }
+
+        .form-header h1 {
+            font-size: 42px;
+            /* 1.5x larger */
+            color: #2c3e50;
+            font-weight: 700;
+        }
+
+        .form-header .text-secondary {
+            font-size: 21px;
+            /* 1.5x larger */
+            color: #5a6c7d;
+        }
+
+        .card-glass {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(0, 0, 0, 0.08);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .section-title {
+            font-size: 30px;
+            /* 1.5x larger */
+            color: #2c3e50;
+        }
+
+        .section-number {
+            width: 60px;
+            /* 1.5x larger */
+            height: 60px;
+            font-size: 24px;
+        }
+
+        .form-label {
+            font-size: 19.5px;
+            /* 1.5x larger */
+            color: #2c3e50;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .form-hint {
+            font-size: 16.5px;
+            /* 1.5x larger */
+            color: #7f8c8d;
+        }
+
+        .form-input,
+        .form-textarea {
+            font-size: 18px;
+            /* 1.5x larger */
+            padding: 18px;
+            background: #ffffff !important;
+            border: 2px solid #d1d5db;
+            color: #2c3e50 !important;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .form-input:focus,
+        .form-textarea:focus {
+            background-color: #ffffff !important;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+            outline: none;
+        }
+
+        /* Autofill fix */
+        input:-webkit-autofill,
+        input:-webkit-autofill:hover,
+        input:-webkit-autofill:focus,
+        input:-webkit-autofill:active,
+        textarea:-webkit-autofill,
+        textarea:-webkit-autofill:hover,
+        textarea:-webkit-autofill:focus,
+        textarea:-webkit-autofill:active {
+            -webkit-box-shadow: 0 0 0 30px white inset !important;
+            -webkit-text-fill-color: #2c3e50 !important;
+        }
+
+        .form-textarea {
+            min-height: 180px;
+            /* Larger for easier typing */
+        }
+
+        .radio-group {
+            display: flex;
+            gap: 10px;
+            flex-wrap: nowrap;
+            /* Force single line on desktop */
+            width: 100%;
+            overflow-x: auto;
+            /* Safety scroll if screen is too narrow */
+        }
+
+        .radio-option {
+            flex: 1;
+            /* Distribute space equally */
+        }
+
+        .radio-option label {
+            font-size: 16px;
+            /* Slightly reduced to fit all in one line */
+            padding: 15px 10px;
+            /* Reduced side padding */
+            color: #2c3e50;
+            background: #ffffff;
+            border: 2px solid #d1d5db;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            height: 100%;
+            white-space: nowrap;
+            /* Prevent text wrapping inside button */
+        }
+
+        .radio-option input:checked+label {
+            background: #667eea;
+            color: white;
+            border-color: #667eea;
+        }
+
+        .btn {
+            font-size: 21px;
+            /* 1.5x larger */
+            padding: 18px 36px;
+        }
+
+        .progress-text {
+            font-size: 16.5px;
+            /* 1.5x larger */
+            color: #5a6c7d;
+        }
+
+        /* Form Specific Styles */
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--spacing-xs);
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: var(--font-size-sm);
+            transition: all var(--transition-normal);
+        }
+
+        .back-link:hover {
+            color: var(--primary-color);
+            transform: translateX(-4px);
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-md);
+            font-size: var(--font-size-2xl);
+        }
+
+        .section-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: var(--primary-gradient);
+            border-radius: 50%;
+            font-size: var(--font-size-lg);
+            font-weight: 700;
+        }
+
+        .form-hint {
+            font-size: var(--font-size-sm);
+            color: var(--text-muted);
+            margin-top: var(--spacing-xs);
+            margin-bottom: var(--spacing-sm);
+            font-style: italic;
+        }
+
+        .form-actions {
+            display: flex;
+            justify-content: center;
+        }
+
+        .form-actions .btn {
+            min-width: 200px;
+        }
+
+        .success-card {
+            padding: var(--spacing-2xl);
+        }
+
+        .success-icon {
+            display: inline-block;
+            animation: scaleIn 0.5s ease;
+        }
+
+        @keyframes scaleIn {
+            from {
+                transform: scale(0);
+                opacity: 0;
+            }
+
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            body {
+                font-size: 16px;
+            }
+
+            .form-header h1 {
+                font-size: 32px;
+            }
+
+            .section-title {
+                font-size: 24px;
+            }
+
+            .section-number {
+                width: 48px;
+                height: 48px;
+                font-size: 20px;
+            }
+
+            .radio-group {
+                flex-direction: column;
+                gap: 8px;
+            }
+
+            .radio-option {
+                flex: 1 1 100%;
+            }
+
+            .radio-option label {
+                font-size: 16px;
+                padding: 12px 18px;
+                width: 100%;
+                text-align: center;
+            }
+        }
+    </style>
+</body>
+
+</html>
